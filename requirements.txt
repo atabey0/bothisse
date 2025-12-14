@@ -1,0 +1,7 @@
+python-telegram-bot
+yfinance
+pandas
+ta
+google-generativeai
+GoogleNews
+openpyxl
